@@ -1,0 +1,76 @@
+{
+  "name": "Visual Momentum 선물",
+  "data_folder": "visual_momentum_futures",
+  "max_bars": 9999,
+  "data_start": "2021-12-27",
+  "roll_gap": {"std_multiplier": 4, "min_abs_gap": 0.01},
+  "selected_version": "factor_only",
+
+  "universe": [
+    {"root": "ES", "symbol": "ESH27", "point_value": 50,  "exchange": "FCME", "market": "overseas", "sector": "주가지수"},
+    {"root": "NQ", "symbol": "NQH27", "point_value": 20,  "exchange": "FCME", "market": "overseas", "sector": "주가지수"},
+    {"root": "YM", "symbol": "YMH27", "point_value": 5,  "exchange": "FCME", "market": "overseas", "sector": "주가지수"},
+    {"root": "RTY", "symbol": "RTYH27", "point_value": 50, "exchange": "FCME", "market": "overseas", "sector": "주가지수"},
+    {"root": "K200", "symbol": "A0173000", "point_value": 250000, "market": "domestic", "sector": "주가지수"},
+    {"root": "ZF", "symbol": "ZFH27", "point_value": 1000,  "exchange": "FCME", "market": "overseas", "sector": "금리"},
+    {"root": "ZN", "symbol": "ZNH27", "point_value": 1000,  "exchange": "FCME", "market": "overseas", "sector": "금리"},
+    {"root": "ZB", "symbol": "ZBH27", "point_value": 1000,  "exchange": "FCME", "market": "overseas", "sector": "금리"},
+    {"root": "KTB3", "symbol": "A6573000", "point_value": 1000000, "market": "domestic", "sector": "금리"},
+    {"root": "6E", "symbol": "6EH27", "point_value": 125000,  "exchange": "FCME", "market": "overseas", "sector": "통화"},
+    {"root": "6J", "symbol": "6JH27", "point_value": 125000,  "exchange": "FCME", "market": "overseas", "sector": "통화"},
+    {"root": "6B", "symbol": "6BH27", "point_value": 62500,  "exchange": "FCME", "market": "overseas", "sector": "통화"},
+    {"root": "6A", "symbol": "6AH27", "point_value": 100000,  "exchange": "FCME", "market": "overseas", "sector": "통화"},
+    {"root": "6C", "symbol": "6CH27", "point_value": 100000,  "exchange": "FCME", "market": "overseas", "sector": "통화"},
+    {"root": "CL", "symbol": "CLG27", "point_value": 1000,  "exchange": "FCME", "market": "overseas", "sector": "에너지"},
+    {"root": "NG", "symbol": "NGG27", "point_value": 10000,  "exchange": "FCME", "market": "overseas", "sector": "에너지"},
+    {"root": "HO", "symbol": "HOG27", "point_value": 42000,  "exchange": "FCME", "market": "overseas", "sector": "에너지"},
+    {"root": "RB", "symbol": "RBG27", "point_value": 42000,  "exchange": "FCME", "market": "overseas", "sector": "에너지"},
+    {"root": "GC", "symbol": "GCG27", "point_value": 100,  "exchange": "FCME", "market": "overseas", "sector": "금속"},
+    {"root": "SI", "symbol": "SIH27", "point_value": 5000,  "exchange": "FCME", "market": "overseas", "sector": "금속"},
+    {"root": "HG", "symbol": "HGH27", "point_value": 25000,  "exchange": "FCME", "market": "overseas", "sector": "금속"},
+    {"root": "ZC", "symbol": "ZCH27", "point_value": 50,  "exchange": "FCME", "market": "overseas", "sector": "농산물"},
+    {"root": "ZS", "symbol": "ZSH27", "point_value": 50,  "exchange": "FCME", "market": "overseas", "sector": "농산물"},
+    {"root": "ZW", "symbol": "ZWH27", "point_value": 50,  "exchange": "FCME", "market": "overseas", "sector": "농산물"}
+  ],
+
+  "model": {
+    "seed": 42,
+    "lookback": 28,
+    "horizon": 5,
+    "train_days": 300,
+    "val_days": 60,
+    "purge_days": 5,
+    "retrain_months": 3,
+    "min_names": 10,
+    "label_upper_q": 0.75,
+    "label_lower_q": 0.25,
+    "min_label_edge": 0.0,
+    "batch_size": 128,
+    "max_epochs": 12,
+    "early_stopping": 4,
+    "lr": 0.0007,
+    "weight_decay": 0.0001
+  },
+
+  "versions": {
+    "factor_only": {"cnn": 0.0, "momentum": 0.50, "reversal": 0.30, "rsi": 0.10, "volume": 0.10},
+    "cnn_only":    {"cnn": 1.0, "momentum": 0.0,  "reversal": 0.0,  "rsi": 0.0,  "volume": 0.0},
+    "factor_cnn":  {"cnn": 0.5, "momentum": 0.25, "reversal": 0.15, "rsi": 0.05, "volume": 0.05}
+  },
+
+  "portfolio": {
+    "long_names": 5,
+    "short_names": 5,
+    "max_per_sector": 2,
+    "risk_per_name": 0.03,
+    "max_weight": 0.5,
+    "cost": 0.0003
+  },
+
+  "signal": {"capital_usd": 1000000, "usdkrw": 1400},
+
+  "backtest": {
+    "compare": {"start_date": "2024-01-01", "end_date": "2026-06-30"},
+    "confirm": {"start_date": "2026-07-01", "end_date": "2026-11-30"}
+  }
+}
