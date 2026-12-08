@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-07",
+  "version": "factor_only",
+  "problems": [],
+  "targets": [
+    {
+      "root": "KTB3",
+      "symbol": "A6573000",
+      "market": "domestic",
+      "sector": "금리",
+      "score": 0.909,
+      "weight": 0.5,
+      "contracts": 7
+    },
+    {
+      "root": "ZB",
+      "symbol": "ZBH27",
+      "market": "overseas",
+      "sector": "금리",
+      "score": 0.882,
+      "weight": 0.282,
+      "contracts": 3
+    },
+    {
+      "root": "YM",
+      "symbol": "YMH27",
+      "market": "overseas",
+      "sector": "주가지수",
+      "score": 0.785,
+      "weight": 0.158,
+      "contracts": 1
+    },
+    {
+      "root": "6J",
+      "symbol": "6JH27",
+      "market": "overseas",
+      "sector": "통화",
+      "score": 0.773,
+      "weight": 0.5,
+      "contracts": 6
+    },
+    {
+      "root": "6C",
+      "symbol": "6CH27",
+      "market": "overseas",
+      "sector": "통화",
+      "score": 0.758,
+      "weight": 0.5,
+      "contracts": 7
+    },
+    {
+      "root": "SI",
+      "symbol": "SIH27",
+      "market": "overseas",
+      "sector": "금속",
+      "score": 0.15,
+      "weight": -0.053,
+      "contracts": 0
+    },
+    {
+      "root": "RB",
+      "symbol": "RBG27",
+      "market": "overseas",
+      "sector": "에너지",
+      "score": 0.257,
+      "weight": -0.097,
+      "contracts": -1
+    },
+    {
+      "root": "HO",
+      "symbol": "HOG27",
+      "market": "overseas",
+      "sector": "에너지",
+      "score": 0.312,
+      "weight": -0.077,
+      "contracts": -1
+    },
+    {
+      "root": "GC",
+      "symbol": "GCG27",
+      "market": "overseas",
+      "sector": "금속",
+      "score": 0.391,
+      "weight": -0.086,
+      "contracts": 0
+    },
+    {
+      "root": "K200",
+      "symbol": "A0173000",
+      "market": "domestic",
+      "sector": "주가지수",
+      "score": 0.412,
+      "weight": -0.047,
+      "contracts": 0
+    }
+  ]
+}
