@@ -151,7 +151,7 @@ week08/
 | `rule_violations` | 포지션 규칙 위반 내용 (비어 있으면 통과) |
 | `target_weight` | 상품별 목표 비중 (+ 매수, − 매도) |
 
-- GASF는 `pyts` 대신 numpy로 직접 계산합니다.
+- GASF는 `pyts` 대신 NumPy로 직접 계산합니다.
 - CNN은 같은 설정에서 결과가 재현되도록 CPU, 결정적 연산, 시드를 고정했습니다.
 
 ## 5. 실행 방법
@@ -236,7 +236,7 @@ jupyter nbconvert --execute --to notebook --inplace week08/plots.ipynb
 
 **비용 민감도** (괄호 안은 샤프)
 
-비용은 회전율(`turnover`) 1당 bp(0.01%)로 계산합니다. 기본값은 3bp입니다.
+비용은 회전율(`turnover`)에 비용률을 곱해 계산하며, 기본 비용률은 3bp(0.03%)입니다.
 
 | 기간, 버전 | 1bp | 3bp | 5bp |
 | --- | ---: | ---: | ---: |
